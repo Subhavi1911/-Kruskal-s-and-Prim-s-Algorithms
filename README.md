@@ -119,29 +119,5 @@ Total MST Cost: 39
 - heapq (Priority Queue)
 - Union-Find (Disjoint Set)
 
----
+--
 
-## 📚 Applications
-
-- Computer Network Design
-- Road and Railway Planning
-- Electrical Grid Design
-- Water Distribution Networks
-- Cable and Optical Fiber Layout
-- Network Optimization Problems
-
----
-
-## 🎯 Learning Outcomes
-
-- Understand Minimum Spanning Trees (MST).
-- Compare Kruskal's and Prim's algorithms.
-- Learn Greedy Algorithms.
-- Implement Union-Find with Path Compression.
-- Use Priority Queues (Min-Heaps) in Python.
-
----
-
-## 📜 License
-
-This project is intended for educational and learning purposes.
